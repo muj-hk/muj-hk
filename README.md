@@ -1,0 +1,30 @@
+# Mujaddad Hassan Khan
+
+AI automation engineer and software engineer in Islamabad, working remotely with teams in the US, Canada and UK.
+
+I build AI agents and the software around them: the data model, the approval steps, the security, and the part where real people use it on a busy day.
+
+## What I've built
+
+**Munshi AI** · [munshiai.pk](https://munshiai.pk/)
+Point-of-sale and bookkeeping software in Roman Urdu for Pakistani shops, with an AI assistant that drafts entries and waits for a human to approve them. Supabase, edge functions calling Claude, row-level security per shop. Live since August 2026 and in regular use by independent mobile shops. Source is private.
+
+**Maqam** · [maqam.com.pk](https://maqam.com.pk/)
+Multi-tenant property management for short-term rental and BnB operators in Pakistan: bookings, a shared calendar, caretaker expenses and cash tracking. Source is private.
+
+**Growmated** · [growmated.com](https://growmated.com/)
+Fixed-price AI automation for agencies and service businesses: AI agents connected to CRMs over MCP, custom integrations, voice and SMS agents.
+
+## Background
+
+- Ran GoHighLevel systems across 75+ accounts, booking 500+ appointments a month
+- Completed 100+ A2P 10DLC registrations
+- Most recently managed those accounts through an MCP connection, with AI doing work that used to be done by hand
+
+## Working on now
+
+An open-source reactivation engine: an AI agent that re-engages old leads, with approval steps and opt-out handling built in. Repo coming this month.
+
+## Contact
+
+mujaddad@growmated.com · [LinkedIn](https://www.linkedin.com/in/mujaddadhassankhan/)
