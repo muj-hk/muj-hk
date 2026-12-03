@@ -17,9 +17,10 @@ Fixed-price AI automation for agencies and service businesses: AI agents connect
 
 ## Background
 
-- Ran GoHighLevel systems across 75+ accounts, booking 500+ appointments a month
-- Completed 100+ A2P 10DLC registrations
-- Most recently managed those accounts through an MCP connection, with AI doing work that used to be done by hand
+- Administered a portfolio of more than 75 client CRM accounts, with campaigns generating over 500 booked appointments a month
+- Technical point of contact for a 10-person team, reporting directly to the founder
+- Completed more than 100 A2P 10DLC registrations
+- Most recently operated those accounts through an MCP connection, with AI applying changes across every account at once
 
 ## Working on now
 
