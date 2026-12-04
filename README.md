@@ -6,13 +6,13 @@ I build AI agents and the software around them: the data model, the approval ste
 
 ## What I've built
 
-**Munshi AI** · [munshiai.pk](https://munshiai.pk/)
-Point-of-sale and bookkeeping software in Roman Urdu for Pakistani shops, with an AI assistant that drafts entries and waits for a human to approve them. Supabase, edge functions calling Claude, row-level security per shop. Live since August 2026 and in regular use by independent mobile shops. Source is private.
+**Munshi AI** · [munshiai.pk](https://munshiai.pk)
+Point-of-sale and bookkeeping software in Roman Urdu for Pakistan's mobile phone shops: per-IMEI stock, customer and dealer ledgers, daily cash register. Live since August 2026 and in regular use by independent dealers. Supabase, row-level security per shop, and an AI entry agent (edge functions calling Claude, human approval before anything is saved) that is in testing ahead of customer rollout. Source is private.
 
-**Maqam** · [maqam.com.pk](https://maqam.com.pk/)
+**Maqam** · [maqam.com.pk](https://maqam.com.pk)
 Multi-tenant property management for short-term rental and BnB operators in Pakistan: bookings, a shared calendar, caretaker expenses and cash tracking. Source is private.
 
-**Growmated** · [growmated.com](https://growmated.com/)
+**Growmated** · [growmated.com](https://growmated.com)
 Fixed-price AI automation for agencies and service businesses: AI agents connected to CRMs over MCP, custom integrations, voice and SMS agents.
 
 ## Background
